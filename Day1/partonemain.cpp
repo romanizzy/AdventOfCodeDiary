@@ -1,3 +1,11 @@
+//
+//
+// THIS IS DAY ONE PART 1.
+// I WILL POST PART 2 UNDER A SEPARATE FILE THAT INCLUDES PART 1 AND 2
+//
+//
+//
+//
 #include <vector>
 #include <iostream>
 #include <fstream>

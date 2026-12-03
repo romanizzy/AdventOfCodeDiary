@@ -9,8 +9,8 @@ I had to search various sites to find a version that
 would work for me, and I still have trouble understanding
 it fully.
 
-In regards to time, this took me one hour on the first
-and two hours on the second. I was unable to stay very 
+In regards to time, this took me one hour on December First
+and two hours on December second. I was unable to stay very 
 focused on the task and I found myself getting discouraged when
 I had to search something I thought I knew, but was getting wrong.
 
@@ -18,3 +18,12 @@ Most of the time spent was needed for relearning certain
 topics and finding out what was wrong with the syntax of my code.
 
 Let this be my own lesson to consistently practice every day!!
+
+Finished 11:00PM 12/2/2026
+Link to puzzle: https://adventofcode.com/2026/day/1
+
+Part 2 was unexpected and only discovered when searching the website
+for the next day.
+Part 2 was simple and very similar to part 1, just was the backwards order.
+This was really easy since I didn't have to rebuild everything from scratch,
+or research how to do a specific technique again. This only took me thiry minutes.
