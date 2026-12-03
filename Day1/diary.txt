@@ -1,0 +1,20 @@
+For Day one, this was a simple exercise but challenged 
+my ability to recall certain skills. I have definetly
+been out of practice, but this was a good way to gauge 
+where my bad spots are at.
+
+Unordered maps were not a challenge to relearn, however,
+sorting the unordered map using pairs was confusing.
+I had to search various sites to find a version that
+would work for me, and I still have trouble understanding
+it fully.
+
+In regards to time, this took me one hour on the first
+and two hours on the second. I was unable to stay very 
+focused on the task and I found myself getting discouraged when
+I had to search something I thought I knew, but was getting wrong.
+
+Most of the time spent was needed for relearning certain 
+topics and finding out what was wrong with the syntax of my code.
+
+Let this be my own lesson to consistently practice every day!!
