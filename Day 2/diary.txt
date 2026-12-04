@@ -1,0 +1,27 @@
+Day two, this exercise was slightly more difficult for me.
+I definitely did not used the most optimized method, however
+I was still able to get the solution.
+
+The largest problem I had with the problem was getting the right
+solution. I had the math right in my head, however I kept messing up 
+the count solution. As a result my first answer was ONE more than the
+actual solution. After several attempts that were obviously wrong,
+I revised and came back to it after a short break. This resulted in 
+a clearer head and allowed me to find my counting mistake. I was adding one
+at the beginning when I didn't need to. TADA! Correct solution.
+
+After struggling through part one, part two appeared. This solution was easier
+to get to. I used the same counting method as before, but this time I needed to
+find the longest path possible. The order of the letters would matter, and I would
+need to count the occurance of each letter. This was because the letter that 
+would be the furthest from the waypoint letter is the same letter. I completed this 
+task using an unordered map and using the longest route pattern to establish 
+the pattern for longest length. Thankfully this was faster since I refreshed my memory
+of unordered maps yesterday. 
+
+When I review this after Christmas, I will probably see how I could have optimized 
+this problem for a simpler solution. For now this works and got me the answer!
+
+Completion times of each part is commented at te bottom of each .cpp file.
+Learned about the reddit page which was AWESOME. so many people are using different
+languages and comming up with different solutions. Its awesome.
