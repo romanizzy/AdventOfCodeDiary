@@ -5,7 +5,7 @@ using namespace std;
 
 int main() {
 
-    //the pattern to follow is obbvb
+    //the pattern to follow is obbvb for short testing. Also should try all the other versions provided on the site
     //string input = "obbvb";
     string input = "rvgovgoggygrgovoogogoygoryryorgyyrrgoygggrvrrvroggrgyrgvoggrygroggrygovrogorggvvoorrggoggrvgoogrggrvyororroovrgvrgroggoyogggvorggyvrovyrrgrorvygggrgvrrgrgroggvvoggyvvrygrogygyyooyvgggogoggygrorooyogrvrggvrrggorogryorrrggogrrrrvyvrrorrrogoygvggvogorgrrvogygroyrygrvooggrrovvoryvorggvyyyrorrgyoorrorrgvrvoggroorovggrgvgrvrgorryogoygvvgoyrrorgrvgyvogorygyrgoorovorgrrrrroyggrvrggyggorgrorgrogvgrrgyrvvygrgyorororggrvyvyooorgggrrygryvoogygggrrryvoyorvvyrgrvogrgggggggovorgvrroyvgvorrrryggogryyoogvyogyrvrrrooogrvorgyogroyoroogroyvgvygovooggrrrrrovrrorggvrggggggyvyvgggoororoorryrgyrgrrvrygogoyggorgyrvgorrrgorgrggoogyyyvgyoroyyyroyogrrvrrggryryyoygogyygrrvrvgrororogvrgggyyvvoovyoryrgooyvyrooyvvogyvrgrrorovygovyoyovygygoygyvgyrvgryorvgrgyvyoogrryyrvrvgrrvrgogorrooooggroryyrgrvyogorrgyyyroyoooorvrooryvogororovyrgyovyggoorrrvgroororgvrvygrgoryrggyoggoggyroogvygooyoggorgovvvoorogvvrogrygrrvgyggorogryrogrovrgrgogygrvyggvyogrgrgogggygoorggovg";
     string pattern = "roygbv";
@@ -62,42 +62,10 @@ int main() {
         }
     }
 
-    //ifstream inputfile("pattern.txt");
-
-    /*if(!inputfile.is_open()){
-        cout << "Error: Input file could not open" << endl;
-        return 1;
-    }
-
-    
-    string x;
-    while(inputfile >> x){
-        //cout << x << endl;
-    }
-
-    int sum = 0;
-    int count = 1;
-    int pointer = 1;
-    cout << pattern.length();
-    while(!pattern.empty()){
-        if(x[pointer]==pattern[0]){
-            pattern.erase(pattern.begin());
-            cout << "found match" << endl;
-        }
-        else{
-            //count++;
-            //cout << count << endl;
-        }
-        pointer++;
-        cout << pointer << endl;
-
-    }
-    
-
-
-    inputfile.close();*/
-
     cout << total << endl;
     return total;
 
 }
+
+//Part one started at 1:45 PM on 12/10/2022
+//Part one completed at 5:30 PM on 12/10/2022
